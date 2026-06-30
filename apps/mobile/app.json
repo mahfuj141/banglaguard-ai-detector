@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "BanglaGuard",
+    "slug": "banglaguard-ai-detector",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#060914"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#060914"
+      }
+    }
+  }
+}

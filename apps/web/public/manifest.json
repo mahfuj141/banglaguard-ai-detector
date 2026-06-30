@@ -1,0 +1,12 @@
+{
+  "name": "BanglaGuard AI Detector",
+  "short_name": "BanglaGuard",
+  "description": "Bangla AI text likelihood detector powered by Gemini.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060914",
+  "theme_color": "#38bdf8",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

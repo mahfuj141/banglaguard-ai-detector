@@ -1,0 +1,12 @@
+{
+  "name": "bangla-ai-detector-suite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web + phone app for Bangla AI-generated text likelihood detection using Gemini as primary model.",
+  "scripts": {
+    "web:dev": "npm --prefix apps/web run dev",
+    "web:build": "npm --prefix apps/web run build",
+    "web:start": "npm --prefix apps/web run start",
+    "mobile:start": "npm --prefix apps/mobile run start"
+  }
+}
