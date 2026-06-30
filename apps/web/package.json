@@ -12,9 +12,9 @@
   },
   "dependencies": {
     "@google/genai": "latest",
-    "next": "latest",
-    "react": "latest",
-    "react-dom": "latest",
+    "next": "15.5.6",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
     "zod": "latest"
   },
   "devDependencies": {}
